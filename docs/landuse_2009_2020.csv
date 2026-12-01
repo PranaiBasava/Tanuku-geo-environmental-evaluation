@@ -1,0 +1,14 @@
+class,area_2009_sqkm,pct_2009_report,area_2020_sqkm,pct_2020_report,in_2009_table,in_2020_table,note
+Built-up land,10.911,15.59,16.645,23.802,yes,yes,"2020 value from report Table 4.4. Deck slide and report section 4.6 give 16.61 sq km (23.79%)."
+Double crop,48.366,69.17,51.10,73.08,yes,yes,"Part of the 2020 increase is likely reclassified 2009 'plantation with mixed crop' area (see limitations.md)."
+Plantation with mixed crop,8.57,12.25,,,yes,no,"2009 only. No matching class in the 2020 table, so the two years are not like-for-like."
+Plantation,0.50,0.71,0.178,0.255,yes,yes,"Deck 2020 table gives 0.1788 sq km with a copied percentage of 2.036%. Correct share is about 0.26%."
+Fallow land,0.52157,0.74,1.42,2.034,yes,yes,"Deck 2020 table gives 1.423 sq km."
+Canal / channel,0.586,0.83,0.355,0.5076,yes,yes,"Deck labels the 2020 row 'Gostani-Velpuru canal'."
+Drain,0.083,0.119,0.065,0.0929,yes,yes,"Deck labels the 2020 row 'Gostanadi drain'."
+Tanks,0.424,0.60,0.116,0.165,yes,yes,
+Aquaculture,,,0.034,0.0486,no,yes,"Appears only in 2020."
+Crop land,,,,,no,no,"Shown in the 2020 map legend. No area reported."
+Industry,,,,,no,no,"Shown in the 2020 map legend. No area reported."
+Poultry,,,,,no,no,"Shown in the 2020 map legend. No area reported."
+Total (as stated in report),69.97,100,69.97,100,yes,yes,"Study area is given as 69.93 sq km in report section 1.3. The 2020 rows add up to 69.913 sq km."

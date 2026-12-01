@@ -1,0 +1,26 @@
+Geo-Environmental Evaluation of Tanuku and Its Environs Using Geospatial Technologies
+
+Copyright (c) 2021 B. S. S. Pranai, Y. Thirupathi Reddy, K. Tarun Thimothy, Shaik Sameer, M. Santa Rao
+
+Except where noted below, the written material, data tables, maps produced by the
+project team, field photographs and the project report in this repository are licensed
+under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+
+You may share and adapt this material for any purpose, provided you give appropriate
+credit to the five team members named above, link to the license, and indicate if
+changes were made.
+
+License summary: https://creativecommons.org/licenses/by/4.0/
+Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Not covered by this license:
+
+- maps/03_drainage_and_irrigation_West_Godavari_district.jpg was prepared by the
+  Geospatial Information Centre, Department of Civil Engineering, S.R.K.R. Engineering
+  College, Bhimavaram (funded by the NRDMS and ESS divisions, Department of Science and
+  Technology). It is included for reference only.
+- The satellite image shown in maps/01_location_map_satellite_FCC.jpg and in the
+  project report remains subject to the terms of its data provider.
+- The S.R.K.R. Engineering College name and logo in the project report.
+
+The script in scripts/ may be used under the same CC BY 4.0 terms.

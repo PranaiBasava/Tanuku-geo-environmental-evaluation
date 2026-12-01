@@ -1,0 +1,27 @@
+# Raw satellite imagery and GIS working files (do not publish raw data)
+*.tif
+*.tiff
+*.img
+*.ecw
+*.jp2
+*.hdf
+*.SAFE/
+*.aux.xml
+*.ovr
+
+# Original source documents (contain registration numbers)
+source/
+*_original*.pdf
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS and editor files
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
